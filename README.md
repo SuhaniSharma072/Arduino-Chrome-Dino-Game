@@ -13,3 +13,13 @@ A simple Arduino version of Chrome's offline dinosaur game, played on a 16x2 I2C
 
 
 <img width="1172" height="1486" alt="image" src="https://github.com/user-attachments/assets/c49a8732-b48b-4fd8-a016-e233de43da42" />
+
+
+ 
+
+
+
+https://github.com/user-attachments/assets/c5989804-f3bf-4616-b88d-817c87cf638f
+
+
+
